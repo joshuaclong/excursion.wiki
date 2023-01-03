@@ -17,15 +17,20 @@
 _Excursions Design Mockup is built using the following technologies:_
 
 **HTML5**
+
 **CSS**
 
 
 ### Future plans
 _Some features that we are planning to add in the future include:_
 
+
 Applications for both IOS and Android.
+
 Integration with a payment gateway for booking payments.
+
 Personalization recommendations based on users' past bookings and search history.
+
 Integration with popular travel loyalty programs.
 
 We hope you enjoy using Excursion and look forward to hearing your feedback!
